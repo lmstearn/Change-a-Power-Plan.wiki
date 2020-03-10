@@ -15,3 +15,4 @@ The script is of little use for a rig with the "Modern Standby" feature.
 * Reformat code, & error checking
 * v1.3
 * Only one messagebox popup required
+* Improve Example
